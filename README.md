@@ -6,15 +6,18 @@ published anything — how to get a page off their laptop and onto a real `https
 Eight lessons, in order, each ending in something visible: a page in a browser, a live URL, a
 green deployment. No prior knowledge of servers, Git or hosting is assumed.
 
+**Start here:** [read the workbook (PDF, 26 pages)](publish-your-website-on-vercel.pdf) ·
+[download the starter site (zip, 3 KB)](my-first-website.zip)
+
 ## What is inside
 
 | File | What it is |
 |---|---|
-| `publish-your-website-on-vercel.pdf` | The workbook, 26 pages, A4, printable. Start here. |
-| `publish-your-website-on-vercel.md` | The source of truth. Edit this, then rebuild the PDF. |
-| `starter-site/` | A complete working site: `index.html`, `style.css`, `about.html`, `404.html`, `images/dog.svg`. |
-| `my-first-website.zip` | The same site zipped, for handing to someone who should not have to use git. |
-| `build.py` | Renders the PDF from the Markdown and rebuilds the zip. |
+| [`publish-your-website-on-vercel.pdf`](publish-your-website-on-vercel.pdf) | The workbook, 26 pages, A4, printable. Start here. |
+| [`publish-your-website-on-vercel.md`](publish-your-website-on-vercel.md) | The source of truth. Edit this, then rebuild the PDF. |
+| [`starter-site/`](starter-site/) | A complete working site: `index.html`, `style.css`, `about.html`, `404.html`, `images/dog.svg`. |
+| [`my-first-website.zip`](my-first-website.zip) | The same site zipped, for handing to someone who should not have to use git. |
+| [`build.py`](build.py) | Renders the PDF from the Markdown and rebuilds the zip. |
 
 ## The lessons
 
