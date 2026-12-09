@@ -1,0 +1,12 @@
+# rendered by build.py, regenerate instead of committing
+_render.html
+.check/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# OS noise
+.DS_Store
+Thumbs.db
